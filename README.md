@@ -6,7 +6,7 @@
 
 🎯 **Data-Driven Analyst | Merchandiser | Procurement Professional | Dashboard Builder**
 
-I am a results-oriented data analyst with a passion for transforming raw data into meaningful business insights. With experience in Power BI, Excel, Python, and SQL, I help organizations make data-driven decisions that improve efficiency and profitability.
+I am a results-oriented data analyst passionate about turning raw data into meaningful business insights. With experience in Power BI, Excel, Python, and SQL, I help organizations make data-driven decisions that improve efficiency and profitability.
 
 - My background includes merchandising, planning, and supply chain operations, inventory tracking, and financial reporting—often working cross-functionally to optimize   performance.
 - My passion lies in **simplifying complex data**, deriving **actionable insights**, and supporting **timely decision-making** for operational efficiency.
@@ -17,7 +17,7 @@ I am a results-oriented data analyst with a passion for transforming raw data in
 ## 📫 Contact
 
 - 📍  Based in: Nairobi, Kenya
-- 🏢 Hela Intimates EPZ Ltd
+- 🏢  KenAfric Manufacturing LTD
 - 📫 Email: [kenwarorwa@gmail.com]
 - 💼 LinkedIn: [kenkaranja](www.linkedin.com/in/ken-karanja-864108105)
 
@@ -49,12 +49,13 @@ I am a results-oriented data analyst with a passion for transforming raw data in
 ---
 
 ### 🏭 ERP Systems  
-- **SAP S/4HANA FASHION – SD & MM Modules** (Order processing, materials management, reporting)
+- **SAP S/4HANA FASHION – PP & MM Modules** (Order processing, materials management, reporting)
 
 ---
 
 ### 🔄 Operations & Planning  
-- Supply Chain Coordination  
+- Supply Chain Coordination
+- Manufacturing Analytics  
 - Production Planning  
 - Procurement & Merchandising  
 
@@ -81,7 +82,7 @@ I am a results-oriented data analyst with a passion for transforming raw data in
 
 ## 📈 What I Do
 
-- Analyze raw data to extract insights that faciliate operational improvements and track business profitability
+- Analyze raw data to extract insights that facilitate operational improvements and track business profitability
 - Build performance dashboards that drive clarity  
 - Track KPIs across logistics, merchandising, production, and sales  
 - Optimize workflows using smart tools and cross-functional teams' collaboration  
